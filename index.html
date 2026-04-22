@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fisioterapia Especializada | Sebastián Ramón</title>
+    <link rel="icon" type="image/png" href="assets/icono.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="header-logo"></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="#about">Acerca de</a>
+                <a href="#services">Servicios</a>
+                <a href="#appointments">Citas</a>
+                <a href="#gallery">Galería</a>
+                <a href="#schedule">Horarios</a>
+                <a href="#location">Ubicación</a>
+                <a href="#social-media">Contacto</a>
+            </nav>
+            <a href="#" class="btn btn-primary" id="nav-cta" target="_blank">Agendar Cita</a>
+        </div>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Fisioterapia Deportiva y Alto Rendimiento</h1>
+            <p>Atención Profesional con Tecnología y Técnicas Avanzadas en Florencia, Caquetá.</p>
+            <a href="#" class="btn btn-primary btn-large" id="hero-cta" target="_blank">Reserva tu Cita Hoy</a>
+        </div>
+    </section>
+
+    <section id="about" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" id="about-title"></h2>
+            <p class="section-subtitle" id="about-desc"></p>
+            <div class="grid-layout" id="about-highlights"></div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="grid-layout" id="services-grid"></div>
+            
+            <h3 class="subsection-title">Técnicas Avanzadas</h3>
+            <div class="grid-layout" id="techniques-grid"></div>
+        </div>
+    </section>
+
+    <section id="appointments" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Tipos de Cita</h2>
+            <div class="grid-layout" id="appointments-grid"></div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2 class="section-title">Galería y Medios</h2>
+            <div class="gallery-mosaic">
+                <div class="gallery-item gallery-featured">
+                    <img src="assets/galeria-1.jpg" alt="Galería - Sesión de fisioterapia" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/galeria-2.jpg" alt="Galería - Tratamiento deportivo" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/masaje.jpg" alt="Galería - Masaje terapéutico" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/estiramiento.jpg" alt="Galería - Estiramiento asistido" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/explicacion.jpg" alt="Galería - Explicación de tratamiento" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Horarios de Atención</h2>
+            <div class="schedule-container">
+                <ul class="schedule-list" id="schedule-list"></ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="section">
+        <div class="container">
+            <h2 class="section-title">Nuestra Ubicación</h2>
+            <p class="location-address" id="address-text"></p>
+            <div class="map-container" id="map-container"></div>
+        </div>
+    </section>
+
+    <section id="social-media" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Conecta con Nosotros</h2>
+            <p class="section-subtitle">¿Tienes dudas o quieres agendar? Contáctanos directamente.</p>
+            <div class="contact-card">
+                <div class="contact-card-items" id="contact-info-row"></div>
+            </div>
+            <p class="section-subtitle" style="margin-top: 40px;">Síguenos para más contenido y novedades.</p>
+            <div class="social-minimal-grid" id="social-cards-grid"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <img src="" alt="Logo" id="footer-logo" class="footer-logo-img">
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <p id="footer-phone"></p>
+                <p id="footer-email"></p>
+            </div>
+            <div class="footer-col">
+                <h4>Síguenos</h4>
+                <div class="social-links" id="footer-social-links"></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Fisioterapia Especializada • Sebastián Ramón. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <div class="fab-container">
+        <a href="#" class="fab whatsapp" id="fab-wa" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" class="fab booking" id="fab-booking" target="_blank"><i class="fa-regular fa-calendar-check"></i> Agendar</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
